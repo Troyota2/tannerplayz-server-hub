@@ -15,8 +15,15 @@ app.get('/', (req, res) => {
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"
   <title>TannerPlayz · Servers</title>
+  <meta name="description" content="Browse all TannerPlayz servers and check their status.">
+  <meta property="og:title" content="TannerPlayz Servers">
+  <meta property="og:description" content="View available servers and their current status.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://tannerplayz.com/tannerplayz-logo.png">
+  <meta property="og:url" content="https://tannerplayz.com/servers">
+  <link rel="canonical" href="https://tannerplayz.com/servers">
   <link rel="icon" type="image/png" href="https://tannerplayz.com/tannerplayz-logo.png">
   <link rel="apple-touch-icon" href="https://tannerplayz.com/tannerplayz-logo.png">
   <script src="https://tannerplayz.com/theme.js"></script>
@@ -154,7 +161,7 @@ app.get('/', (req, res) => {
   <div class="panel">
     <div class="panel-body">
       <div class="row">
-        <span class="game-name">Tien Len</span>
+        <span class="game-name">Tiến Lên</span>
         <span class="badge badge-online">Online</span>
         <span class="row-right"><a href="https://servers.tannerplayz.com/tien-len">View server →</a></span>
       </div>
