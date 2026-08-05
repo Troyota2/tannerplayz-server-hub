@@ -145,7 +145,7 @@ app.get('/', (req, res) => {
   <div class="stats-grid">
     <div class="stat-card">
       <div class="stat-label">Games Available</div>
-      <div class="stat-value">1</div>
+      <div class="stat-value">2</div>
     </div>
     <div class="stat-card">
       <div class="stat-label">Servers Online</div>
@@ -160,6 +160,11 @@ app.get('/', (req, res) => {
   <h2>Games</h2>
   <div class="panel">
     <div class="panel-body">
+      <div class="row">
+        <span class="game-name">Twenty One</span>
+        <span class="badge badge-online">Online</span>
+        <span class="row-right"><a href="https://servers.tannerplayz.com/twenty-one">View server →</a></span>
+      </div>
       <div class="row">
         <span class="game-name">Tiến Lên</span>
         <span class="badge badge-online">Online</span>
