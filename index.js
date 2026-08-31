@@ -26,16 +26,11 @@ app.get('/', (req, res) => {
   <link rel="canonical" href="https://tannerplayz.com/servers">
   <link rel="icon" type="image/png" href="https://tannerplayz.com/tannerplayz-logo.png">
   <link rel="apple-touch-icon" href="https://tannerplayz.com/tannerplayz-logo.png">
-  <script src="https://tannerplayz.com/theme.js"></script>
   <link rel="stylesheet" href="https://tannerplayz.com/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --card-bg: #f9fafb;
-      --card-border: #e5e7eb;
-    }
-    [data-theme="dark"] {
       --card-bg: #1f2937;
       --card-border: #374151;
     }
@@ -103,8 +98,7 @@ app.get('/', (req, res) => {
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
-    .badge-online { background: #d1fae5; color: #065f46; }
-    [data-theme="dark"] .badge-online { background: #022c22; color: #6ee7b7; }
+    .badge-online { background: #022c22; color: #6ee7b7; }
     .row-right { margin-left: auto; font-size: 0.8rem; }
     .row-right a {
       color: var(--accent-blue);
@@ -191,12 +185,6 @@ app.get('/', (req, res) => {
       <a href="https://servers.tannerplayz.com">Servers</a>
     </nav>
     <p style="margin-top: 10px; font-size: 14px;">Enjoying the games? <a href="https://ko-fi.com/tannerplayz" target="_blank">Support the server on Ko-fi ☕</a></p>
-    <div class="toggle-container">
-      <span>Dark Mode</span>
-      <button id="themeToggleBtn" type="button" aria-label="Toggle dark mode">
-        <div class="switch-handle"></div>
-      </button>
-    </div>
     <p>&copy; 2026 TannerPlayz</p>
   </footer>
 </div>
